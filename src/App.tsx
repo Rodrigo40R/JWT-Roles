@@ -17,7 +17,7 @@ function App() {
       </Routes>
 
       <footer style={{ textAlign: 'center', padding: '24px 12px' }}>
-        <p>Desarrollado por Mateo Alejandro Cossio Herrera</p>
+        <p>Desarrollado por Rodrigo Villarroel Ayala</p>
       </footer>
 
     </BrowserRouter>
